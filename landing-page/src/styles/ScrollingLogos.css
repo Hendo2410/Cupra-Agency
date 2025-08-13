@@ -1,0 +1,49 @@
+.clients-heading{
+    text-align: center;
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 40px;
+    color: #111;
+    background-color: #fff;
+    font-family: 'inter';
+  }
+
+.clients-section {
+  padding-top:50px ;
+  border-top: none !important;
+  background-color: white !important;
+}
+
+.logos-slider-wrapper {
+  padding: 20px 0;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.logo-slide {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  height: 100px; /* uniform height */
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.logo-slide img {
+  max-height: 80px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+  transition: filter 0.3s ease;
+}
+
+.slick-slide {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}

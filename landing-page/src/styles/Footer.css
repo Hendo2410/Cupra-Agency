@@ -1,0 +1,159 @@
+/* Footer.css */
+.footer {
+  background-color: #000;
+  color: white;
+  padding: 60px 30px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footercontainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 250px;
+  max-width: 600px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 40px;
+  height: 40px;
+}
+
+.brand {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: 'inter' !important;
+}
+
+.footer-left p {
+  font-family: 'inter' !important;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.footer-left .creator {
+  margin-top: 10px;
+}
+
+.footer-left .creator a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer-right {
+  font-family: 'inter' !important;
+  display: flex;
+  gap: 60px;
+  flex: 1;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  flex-direction: column;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  font-size: 14px;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.footer-column ul li a:hover {
+  color: white;
+}
+
+.social-icons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  justify-items: center;
+}
+
+
+.social-icons a {
+  font-size: 28px;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+.social-icons svg {
+  font-size: 32px !important; /* forces larger icons */
+  width: 20px;
+  height: 20px;
+}
+
+.social-icons a:hover {
+  color: #ff6600; /* or your brand accent */
+}
+
+.copyrights {
+
+  font-size: 14px !important;
+  color: #fff !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+@media (max-width: 768px) {
+  .footercontainer {
+    flex-direction: column;
+    align-items: flex-start;  /* ⬅️ changed from center to left */
+    text-align: left;         /* ⬅️ ensures text aligns left */
+    gap: 20px;
+  }
+
+  .footer-left,
+  .footer-right {
+    align-items: flex-start; /* ⬅️ align each block left */
+    text-align: left;
+  }
+
+  .footer-right {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .footer-column ul {
+    align-items: flex-start;
+  }
+
+  .social-icons {
+    justify-items: flex-start;
+  }
+}
+}

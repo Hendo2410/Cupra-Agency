@@ -1,0 +1,147 @@
+.contact-section {
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  color: white;
+  position: relative;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.75);
+  max-width: 800px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* Headings */
+.contact-form h2 {
+  font-family:'inter';
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact-form p {
+  font-family:'inter';
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* Group wrapper for inputs */
+.form-group {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* Modern input styles */
+.form-group input {
+  flex: 1;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  font-size: 16px;
+  background: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  box-shadow: inset 0 1px 3px rgb(0 0 0 / 0.1);
+}
+
+.form-group input::placeholder {
+  color: #999;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.5);
+}
+
+/* Modern select wrapper */
+.select-wrapper {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.select-wrapper select {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  font-size: 16px;
+  background: #fff;
+  color: #333;
+  font-family: 'Inter', sans-serif;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: inset 0 1px 3px rgb(0 0 0 / 0.1);
+  background-image:
+    linear-gradient(45deg, transparent 50%, #555 50%),
+    linear-gradient(135deg, #555 50%, transparent 50%),
+    linear-gradient(to right, #ccc, #ccc);
+  background-position:
+    calc(100% - 20px) calc(1em + 2px),
+    calc(100% - 15px) calc(1em + 2px),
+    calc(100% - 25px) 0.5em;
+  background-size: 5px 5px, 5px 5px, 1px 1.5em;
+  background-repeat: no-repeat;
+}
+
+.select-wrapper select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.5);
+}
+
+/* Submit button */
+.submit-btn {
+  background: white;
+  color: black;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  font-size: 16px;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.submit-btn:hover {
+  background: #d5d5d5;
+}
+
+.submit-btn.success {
+  background-color: #4caf50;
+  color: white;
+}
+
+.submit-btn.error {
+  background-color: #f44336;
+  color: white;
+}
+
+.submit-btn.loading {
+  background-color: #787878;
+  color: #fff;
+}
+
+.status-icon.white {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-group {
+    flex-direction: column;
+  }
+}
